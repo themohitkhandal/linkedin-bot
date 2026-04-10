@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.example
+.git/
+.gitignore
+*.md
+linkedin_auth.py
